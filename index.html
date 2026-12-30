@@ -219,6 +219,16 @@ summary::after{content:"+";font-size:1.4rem;color:var(--violet);flex:none;line-h
 details[open] summary::after{content:"–"}
 details .a{padding:0 22px 20px;color:var(--muted)}
 
+/* AdSense ad bars */
+.adbar-section{padding:4px 0;margin-block:-30px;position:relative;z-index:1}
+.adbar{max-width:970px;margin-inline:auto;text-align:center}
+.adbar .ad-label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.ad-slot{min-height:118px;display:grid;place-items:center;align-content:center;gap:4px;padding:22px 20px;border-radius:16px;border:1.5px dashed color-mix(in srgb,var(--violet) 45%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--blue) 7%,var(--surface)),color-mix(in srgb,var(--violet) 9%,var(--surface)))}
+.ad-slot .ad-placeholder{font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;color:var(--muted)}
+.ad-slot .ad-placeholder-sub{font-size:.85rem;color:var(--muted)}
+.ad-slot ins.adsbygoogle{display:block;width:100%}
+@media (max-width:680px){.adbar-section{margin-block:-18px}.ad-slot{min-height:108px;padding:18px 14px}}
+
 /* Contact */
 .contact{background:var(--charcoal);color:#e9eaf4}
 .contact-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:start}
@@ -543,6 +553,29 @@ footer.site{background:var(--charcoal);color:#b9bbd0;padding:44px 0 52px}
     </div>
   </section>
 
+  <!-- AD BAR 1 (after Care Plans) -->
+  <div class="adbar-section">
+    <div class="wrap">
+      <aside class="adbar" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div class="ad-slot">
+          <!--
+            GOOGLE ADSENSE — AD UNIT 1
+            Once T provides the AdSense publisher ID and this unit's slot ID:
+            1. Add the AdSense loader (adsbygoogle.js, with client=ca-pub-YOUR-PUBLISHER-ID) once in the page head.
+            2. Delete the two placeholder spans below and paste the ad unit code Google gives you here instead:
+               an "ins" element with class "adsbygoogle", data-ad-client="ca-pub-YOUR-PUBLISHER-ID",
+               data-ad-slot="YOUR-SLOT-ID-1", data-ad-format="auto", data-full-width-responsive="true",
+               followed by Google's push snippet for that unit.
+            Real ads also require AdSense site approval for the live domain and an ads.txt file at the domain root.
+          -->
+          <span class="ad-placeholder">Ad space — Google AdSense</span>
+          <span class="ad-placeholder-sub">Responsive banner</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
   <!-- WORK -->
   <section class="section" id="work">
     <div class="wrap">
@@ -670,6 +703,29 @@ footer.site{background:var(--charcoal);color:#b9bbd0;padding:44px 0 52px}
       </div>
     </div>
   </section>
+
+  <!-- AD BAR 2 (before Contact) -->
+  <div class="adbar-section">
+    <div class="wrap">
+      <aside class="adbar" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div class="ad-slot">
+          <!--
+            GOOGLE ADSENSE — AD UNIT 2
+            Once T provides the AdSense publisher ID and this unit's slot ID:
+            1. Make sure the AdSense loader (adsbygoogle.js, with client=ca-pub-YOUR-PUBLISHER-ID) is added once in the page head.
+            2. Delete the two placeholder spans below and paste the ad unit code Google gives you here instead:
+               an "ins" element with class "adsbygoogle", data-ad-client="ca-pub-YOUR-PUBLISHER-ID",
+               data-ad-slot="YOUR-SLOT-ID-2", data-ad-format="auto", data-full-width-responsive="true",
+               followed by Google's push snippet for that unit.
+            Real ads also require AdSense site approval for the live domain and an ads.txt file at the domain root.
+          -->
+          <span class="ad-placeholder">Ad space — Google AdSense</span>
+          <span class="ad-placeholder-sub">Responsive banner</span>
+        </div>
+      </aside>
+    </div>
+  </div>
 
   <!-- CONTACT -->
   <section class="section contact" id="contact">
